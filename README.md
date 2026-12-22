@@ -9,6 +9,10 @@ Arduino projects from the videos of @rodrigotech3 on [YouTube](https://www.youtu
 
 To get the code, press the green **Code** button, then **Download ZIP**. Unzip it and follow the steps of the project you want.
 
+## Contact
+
+Got a question or an idea? You can find me on social media as @rodrigotech3: [YouTube](https://www.youtube.com/@rodrigotech3), [Instagram](https://www.instagram.com/rodrigotech3/) and [Threads](https://www.threads.com/@rodrigotech3). Issues and pull requests are turned off here.
+
 ## License
 
 The code is under the [MIT License](LICENSE): use it, change it and share it. It comes with no warranty, so check the wiring before you power it.
